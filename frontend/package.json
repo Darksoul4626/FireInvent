@@ -47,6 +47,6 @@
         "openapi-typescript-codegen": "^0.29.0",
         "tailwindcss": "^4.1.13",
         "typescript": "^5.8.2",
-        "vitest": "^3.0.6"
+        "vitest": "^4.1.8"
     }
 }
